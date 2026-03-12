@@ -10,6 +10,6 @@ This repository contains release artifacts only:
 - `rag-windows-x86_64.zip`
 - matching `.sha256` files
 
-The source repository remains private. Download the latest binaries from Releases:
+Download the latest binaries from Releases:
 
 - https://github.com/todience/dotrag-releases/releases/latest
